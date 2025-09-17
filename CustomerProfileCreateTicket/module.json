@@ -1,0 +1,9 @@
+{
+  "name": "Customer Profile Create Ticket",
+  "alias": "customerprofilecreateticket",
+  "description": "Adds a button to create a phone ticket from a customer profile",
+  "version": "1.0.0",
+  "author": "Tom Bruton",
+  "autoload": true
+}
+
